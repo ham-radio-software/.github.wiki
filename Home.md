@@ -4,8 +4,6 @@ Welcome to the ham-radio-software organization, the new home for [D-Rats](https:
 
 This organization may eventually host other projects besides D-Rats.
 
-It appears though the Wiki pages must be associated with a repository, so as D-Rats is the first project here, it will also contain general information about the ham-radio-software organization for now.
-
 The term organization is a GitHub term.   There is no official ham-radio-software organization that it is affiliated with.
 
 # How Can I help?
