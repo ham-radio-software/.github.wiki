@@ -1,6 +1,6 @@
 # Welcome
 
-Welcome to the ham-radio-software organization, the new home for D-Rats.
+Welcome to the ham-radio-software organization, the new home for [D-Rats](https://github.com/ham-radio-software/D-Rats/wiki).
 
 This organization may eventually host other projects besides D-Rats.
 
